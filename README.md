@@ -1,226 +1,98 @@
-# ♡ Dearheart — Love Calculator
+Copy and paste this into `README.md`:
 
-\<p align="center">
-&#x20; \<strong>A little fun with names, numbers, and playful moments.\</strong>
-\</p>
+# Dearheart — Love Calculator
 
-\<p align="center">
-&#x20; A modern, responsive, browser-based Love Calculator built with HTML5, CSS3, and JavaScript.
-&#x20; Enter two names, discover a playful compatibility score, and share the result.
-\</p>
+A responsive, browser-based name-compatibility experience built with HTML5, CSS3, and JavaScript. Enter two names to reveal a playful score, read a short result message, and revisit recent results saved in your browser.
 
-\<p align="center">
-&#x20; \<a href="[https://bishnu-tharu.github.io/dearheart-love-calculator/](https://bishnu-tharu.github.io/dearheart-love-calculator/)">
-&#x20;   \<strong>🌐 Live Demo\</strong>
-&#x20; \</a>
-&#x20; \&nbsp; • \&nbsp;
-&#x20; \<a href="[https://github.com/Bishnu-Tharu/dearheart-love-calculator](https://github.com/Bishnu-Tharu/dearheart-love-calculator)">
-&#x20;   \<strong>📂 GitHub Repository\</strong>
-&#x20; \</a>
-\</p>
+## Project Overview
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5">
-&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3">
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript">
-&#x20; \<img src="[https://img.shields.io/badge/Responsive-Design-8A6D70?style=for-the-badge](https://img.shields.io/badge/Responsive-Design-8A6D70?style=for-the-badge)" alt="Responsive Design">
-\</p>
+Dearheart turns two names into a percentage score and a simple result card. The score is generated from the names themselves, so the same pair produces the same score regardless of entry order. This is a lighthearted name-based calculation, not an assessment of a real relationship.
 
----
+The app runs in the browser without a backend or package installation. Recent results—including the entered names—are saved locally in the browser using `localStorage`; they are not sent to an application server.
 
-## 📖 About the Project
+> **Disclaimer:** Compatibility scores are for entertainment purposes only. They are not scientific and should not be used to assess a relationship.
 
-**Dearheart** is a lightweight and interactive Love Calculator designed to turn two names into a playful compatibility percentage.
+## Live Demo
 
-The application uses a deterministic, name-based scoring algorithm. This means the same pair of names produces the same score, regardless of the order in which the names are entered.
+[Try the expected Dearheart demo](https://bishnu-tharu.github.io/dearheart-love-calculator/)
 
-Beyond the calculation, Dearheart provides a thoughtfully designed interface, animated results, sharing options, and a history of previous calculations.
+This is the live-demo URL provided for the project. Its GitHub Pages deployment could not be verified when this README was prepared, so availability may depend on the repository’s Pages configuration.
 
-The entire application runs directly in the browser without requiring a backend, database, or package installation.
+## GitHub Repository
 
-> **Disclaimer:** Dearheart is an entertainment project. Its compatibility scores are not scientific and do not measure real relationships or personal compatibility.
+[View the Dearheart repository](https://github.com/Bishnu-Tharu/dearheart-love-calculator)
 
-## 🌐 Live Demo
+## Key Features
 
-[**Visit Dearheart — Love Calculator**](https://bishnu-tharu.github.io/dearheart-love-calculator/)
+- Enter two distinct names and receive a score from 0% to 100%.
+- Validate names, supporting letters, spaces, apostrophes, and hyphens.
+- View an animated score, a result message, and the names used.
+- Copy a result or use your browser’s native sharing feature when available.
+- Save the eight most recent results in browser storage and clear the history from the page.
+- Use the responsive interface with keyboard focus styles and reduced-motion support.
+- Run the app entirely in the browser, without an application backend.
 
-Try the application directly in your browser without installing anything.
+## Technologies Used
 
-*Note: The URL is the intended GitHub Pages address. The deployment must be enabled and published before the live demo becomes accessible.*
+| Technology | Purpose |
+| --- | --- |
+| HTML5 | Page structure, form, and content |
+| CSS3 | Layout, responsive styling, animation, and visual design |
+| JavaScript (ES6+) | Input validation, score generation, result actions, and history |
+| Browser APIs | Local storage, clipboard, native sharing, and animation frames |
 
-## ✨ Features
+The page loads DM Sans and Playfair Display fonts from Google Fonts and a decorative image from Unsplash. These external visual assets require an internet connection. The project does not require a package manager or build step.
 
-| Feature                   | Description                                                               |
-| ------------------------- | ------------------------------------------------------------------------- |
-| ❤️ Name-Based Calculation | Generate a playful compatibility score from two names.                    |
-| 🎯 Consistent Results     | The same pair of names produces the same score regardless of entry order. |
-| ✍️ Input Validation       | Supports letters, spaces, apostrophes, and hyphens.                       |
-| 📊 Animated Results       | Displays an animated percentage and a corresponding result message.       |
-| 📋 Copy Result            | Copy the generated result to the clipboard.                               |
-| 🔗 Share Results          | Share results using native browser sharing when available.                |
-| 🕒 Calculation History    | Keep the eight most recent results in browser storage.                    |
-| 🗑️ Clear History         | Remove saved calculation history whenever needed.                         |
-| 📱 Responsive Interface   | Designed to work across desktop, tablet, and mobile screens.              |
-| ♿ Accessibility Support   | Includes keyboard focus styles and reduced-motion support.                |
-
-## 🛠️ Technologies & Tools
-
-The project uses standard frontend technologies and built-in browser capabilities.
-
-| Technology        | Implementation                                               |
-| ----------------- | ------------------------------------------------------------ |
-| HTML5             | Semantic page structure and form elements                    |
-| CSS3              | Responsive layouts, styling, transitions, and animations     |
-| JavaScript (ES6+) | Validation, scoring algorithm, and interactive functionality |
-| Local Storage API | Stores recent calculation history locally                    |
-| Clipboard API     | Copies generated results                                     |
-| Web Share API     | Provides native sharing where supported                      |
-| Google Fonts      | DM Sans and Playfair Display typography                      |
-
-**External resources:** The project loads fonts from Google Fonts and a decorative image from Unsplash. These resources require an internet connection.
-
-## 📂 Project Structure
+## Project Structure
 
 ```text
 dearheart-love-calculator/
-│
-├── index.html       # Main HTML structure
-├── style.css        # Styling and responsive layouts
-├── script.js        # Application logic and interactivity
-│
-└── README.md        # Project documentation
+├── index.html   # Page markup and calculator interface
+├── style.css    # Styling, responsive layout, and animations
+├── script.js    # Validation, scoring, sharing, and history logic
+└── README.md    # Project documentation
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
-Follow these instructions to download and run Dearheart on your local computer.
+You’ll need Git and a modern web browser. Python 3 is recommended for running a local static web server. No dependencies need to be installed.
 
-### Prerequisites
+## Installation Instructions
 
-Before getting started, make sure you have:
-
-- [Git](https://git-scm.com/) installed.
-- A modern web browser.
-- [Python 3](https://www.python.org/) for running a local development server (recommended).
-
-No additional dependencies or package installations are required.
-
-### 1. Clone the Repository
-
-Open your terminal and run:
+Clone the repository and navigate to the project directory:
 
 ```bash
 git clone https://github.com/Bishnu-Tharu/dearheart-love-calculator.git
-```
-
-### 2. Navigate to the Project Directory
-
-```bash
 cd dearheart-love-calculator
 ```
 
-### 3. Run the Application
-
-Start a local development server:
+Start a local web server from the project root:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-On Windows, if `python3` is unavailable, use:
+Open [http://localhost:8000](http://localhost:8000) in your browser. On Windows, use `py -m http.server 8000` if `python3` is not available. You can also open `index.html` directly, but a local server provides a more consistent environment for browser sharing and clipboard features.
 
-```bash
-py -m http.server 8000
-```
+## How to Use
 
-### 4. Open in Your Browser
+1. Open the page and navigate to the calculator.
+2. Enter two different names. Each input accepts up to 30 characters and allows letters, spaces, apostrophes, and hyphens.
+3. Select **Discover compatibility** to view the score and accompanying message.
+4. Select **Copy result** to copy the result text, or **Share** to use your browser’s sharing options. If native sharing is unavailable, the app attempts to copy the text instead.
+5. Review your previous results in the history section. Select **Clear history** to remove saved entries from this browser.
 
-Visit:
+## Screenshots
 
-```text
-http://localhost:8000
-```
+No screenshot files are currently included in the repository. You can preview the interface at the [expected demo URL](https://bishnu-tharu.github.io/dearheart-love-calculator/); its availability has not been verified.
 
-You can now explore and use the Dearheart Love Calculator locally.
-
-Alternatively, open `index.html` directly in your browser. However, using a local server provides a more consistent environment for browser APIs.
-
-## 💡 How to Use
-
-1. Open the Dearheart application.
-2. Navigate to the Love Calculator section.
-3. Enter the first name.
-4. Enter the second name.
-5. Click **Discover Compatibility**.
-6. View the generated percentage and result message.
-7. Use **Copy Result** or **Share** to share your result.
-8. Visit the history section to review previous calculations.
-9. Select **Clear History** to remove locally saved results.
-
-## 🧠 How the Calculation Works
-
-Dearheart uses a deterministic name-based algorithm to generate a score between 0% and 100%.
-
-- Both names are normalized before calculation.
-- The names are processed in a consistent order.
-- A hash-based calculation generates the compatibility score.
-- The same two names produce the same result.
-
-This approach provides consistent results without using an external API or backend service.
-
-It is designed purely for entertainment.
-
-## 🔒 Privacy & Data Storage
-
-Dearheart operates entirely in the user's browser.
-
-- No application backend is required.
-- No user account or registration is needed.
-- Calculation history is stored using the browser's `localStorage`.
-- Previously entered names are included in locally saved history.
-- The application does not send this history to an application server.
-
-Clearing the history from the application removes its saved calculation entries from the browser.
-
-## 📸 Screenshots
-
-Screenshots can be added here to demonstrate the application's interface.
-
-Suggested screenshots:
-
-- Homepage and navigation
-- Calculator input section
-- Generated compatibility result
-- Calculation history section
-- Mobile responsive layout
-
-To add screenshots, create a `screenshots` folder in the project root and place your image files inside it.
-
-Example:
-
-```markdown
-![Dearheart Homepage](screenshots/homepage.png)
-```
-
-## 👨‍💻 Developer
+## Developer Information
 
 **Bishnu Chaudhary**
 
-Aspiring Java Full Stack Developer with an interest in building modern, responsive, and user-friendly web applications.
-
-**Connect with me:**
-
 - GitHub: [@Bishnu-Tharu](https://github.com/Bishnu-Tharu)
-- Email: [bishnuchy600@gmail.com](mailto\:bishnuchy600@gmail.com)
+- Email: [bishnuchy600@gmail.com](mailto:bishnuchy600@gmail.com)
 
-## 📄 License
+## License
 
-No `LICENSE` file is currently included in this repository. Therefore, no open-source license has been specified.
-
-Please contact the developer for permission before redistributing or reusing this project.
-
----
-
-\<p align="center">   Made with care ♡   \<br>   \<strong>Bishnu Chaudhary\</strong> \</p>
-
-\<p align="center">   \<sub>Thank you for visiting Dearheart!\</sub> \</p>
+No `LICENSE` file is currently included in this repository, so no open-source license is specified. Please contact the developer before redistributing or reusing this project.
